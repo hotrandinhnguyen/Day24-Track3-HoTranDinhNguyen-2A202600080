@@ -1,0 +1,41 @@
+question,primary_answer,selfcheck_score,flagged,n_sentences,sentence_scores,latency_ms
+What is the main idea of the Attention Is All You Need paper?,"The main idea of the ""Attention Is All You Need"" paper is to introduce the Transformer model, which relies entirely on self-attention mechanisms to process sequences of data, eliminating the need for recurrent or convolutional architectures. This approach allows for more parallelization during train",0.9667,False,3,"[1.0, 1.0, 0.9]",13585.1
+What was the significance of GPT models in establishing decoder-only transformer architecture?,"GPT models were significant in establishing the decoder-only transformer architecture by demonstrating the effectiveness of using a unidirectional approach for natural language processing tasks. Unlike the original transformer model, which utilized both encoder and decoder components, GPT focuses so",0.95,False,4,"[0.9, 1.0, 1.0, 0.9]",16286.5
+What is InstructGPT and how does it differ from standard GPT?,"InstructGPT is a variant of the GPT (Generative Pre-trained Transformer) model specifically fine-tuned to follow instructions better and provide more useful responses to user prompts. While standard GPT models are trained to generate text based on the patterns in the data they were trained on, Instr",0.9667,False,3,"[1.0, 1.0, 0.9]",24263.0
+How does RAG improve upon standalone LLMs?,"Retrieval-Augmented Generation (RAG) improves upon standalone large language models (LLMs) by integrating external knowledge sources into the generation process. This combination allows RAG to:
+
+1. **Access Up-to-Date Information**: RAG can retrieve relevant documents or data from external databases",0.9375,False,8,"[1.0, 0.9, 1.0, 0.9, 1.0, 0.9, 0.9, 0.9]",27340.5
+What are the main failure modes of retrieval-augmented generation systems?,"Retrieval-augmented generation (RAG) systems can experience several failure modes, including:
+
+1. **Irrelevant Retrieval**: The system retrieves documents or data that are not pertinent to the query, leading to inaccurate or off-topic responses.
+
+2. **Inaccurate Generation**: The generative model ma",0.9429,False,7,"[1.0, 1.0, 0.9, 0.9, 0.9, 0.9, 1.0]",20992.0
+How does the self-attention mechanism enable modern LLMs to capture long-range dependencies?,"The self-attention mechanism enables modern large language models (LLMs) to capture long-range dependencies by allowing each token in a sequence to attend to every other token, regardless of their distance from each other. Here's how it works:
+
+1. **Token Representation**: Each token is represented ",0.9375,False,8,"[1.0, 1.0, 0.9, 1.0, 0.9, 0.9, 0.9, 0.9]",31948.7
+What is the purpose of RLHF in language model training?,"Reinforcement Learning from Human Feedback (RLHF) is used in language model training to improve the model's ability to generate responses that align with human preferences and values. The process involves gathering feedback from humans on model outputs, which is then used to fine-tune the model thro",0.9667,False,3,"[1.0, 1.0, 0.9]",15361.0
+How does fine-tuning differ from RAG in terms of knowledge update?,"Fine-tuning involves updating a model's weights based on new data, allowing it to learn and adapt its responses based on the latest information. This process typically requires a substantial amount of labeled training data and can be resource-intensive.
+
+On the other hand, Retrieval-Augmented Genera",0.9833,False,6,"[1.0, 0.9, 1.0, 1.0, 1.0, 1.0]",26827.9
+What are the trade-offs between self-hosted and API-based model deployment?,"When considering self-hosted versus API-based model deployment, several trade-offs come into play:
+
+### Self-Hosted Deployment:
+**Pros:**
+1. **Control:** Complete control over the environment, configurations, and updates.
+2. **Customization:** Ability to tailor the infrastructure and optimization fo",0.8364,False,11,"[1.0, 0.9, 0.9, 0.9, 0.9, 1.0, 0.9, 0.9, 0.9, 0.0, 0.9]",30619.3
+What factors affect the choice of chunk size in a RAG system?,"The choice of chunk size in a Retrieval-Augmented Generation (RAG) system is influenced by several factors:
+
+1. **Data Characteristics**: The nature of the data being processed (e.g., text complexity, structure, and information density) can dictate optimal chunk sizes for effective retrieval.
+
+2. **",0.9125,False,8,"[1.0, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9]",28875.8
+How does named entity recognition contribute to PII detection?,"Named Entity Recognition (NER) contributes to Personally Identifiable Information (PII) detection by identifying and classifying entities in text that may reveal personal information, such as names, addresses, phone numbers, and email addresses. By using NER, systems can automatically extract and ca",0.9333,False,3,"[1.0, 0.9, 0.9]",15462.9
+What is the difference between BM25 and dense retrieval?,"BM25 is a traditional, sparse retrieval model based on term frequency, inverse document frequency, and document length normalization. It ranks documents based on their relevance to a query using specific heuristics.
+
+Dense retrieval, on the other hand, leverages neural networks to encode both querie",0.76,False,5,"[1.0, 0.9, 1.0, 0.0, 0.9]",24779.4
+How does temperature affect LLM generation in terms of output diversity and factual accuracy trade-offs?,"In large language models (LLMs), the temperature parameter controls the randomness of the output generation. 
+
+- **Low Temperature (e.g., 0.1 - 0.5)**: This setting results in more deterministic and conservative outputs, leading to higher factual accuracy but lower diversity. The model tends to gene",0.9571,False,7,"[1.0, 0.9, 0.9, 1.0, 1.0, 1.0, 0.9]",31232.0
+What causes hallucination in large language models?,"Hallucinations in large language models (LLMs) occur when the model generates text that is factually incorrect, nonsensical, or not grounded in reality. Several factors contribute to this phenomenon:
+
+1. **Training Data Limitations**: LLMs are trained on vast datasets that may include incorrect or m",0.9571,False,7,"[1.0, 1.0, 1.0, 1.0, 0.9, 0.9, 0.9]",46183.1
+What is the role of vector databases in semantic search systems?,"Vector databases play a crucial role in semantic search systems by enabling efficient storage, retrieval, and querying of high-dimensional vector representations of data. In semantic search, the goal is to understand the meaning and context of queries and documents rather than relying solely on keyw",0.9357,False,7,"[1.0, 0.9, 0.95, 0.9, 1.0, 0.9, 0.9]",23142.1
