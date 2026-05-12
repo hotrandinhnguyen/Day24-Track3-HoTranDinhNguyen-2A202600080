@@ -1,0 +1,29 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# FAISS index (rebuild from docs)
+faiss_index/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code session data
+.claude/
+
+# Runtime generated logs
+phase-c/audit_log.jsonl
+
+# Jupyter
+.ipynb_checkpoints/

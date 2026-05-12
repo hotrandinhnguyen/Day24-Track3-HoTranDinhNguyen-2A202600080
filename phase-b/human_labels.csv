@@ -1,0 +1,11 @@
+question_id,question,human_winner,confidence,notes
+1,What techniques developed by Microsoft Research help reduce hallucinations in large language models ,tie,high,Agrees with judge
+2,How does the performance of large language models get affected by example ordering?,tie,high,Agrees with judge
+3,What concerns did Elon Musk express regarding AI?,tie,high,Agrees with judge
+4,What did the Nobel committee say about David Baker's work with AI-generated proteins?,tie,high,Agrees with judge
+5,What are RNNs and how do they relate to transformers?,tie,low,Disagrees — different quality criteria
+6,Who is Hans Uszkoreit and what was his stance on the attention mechanism in language translation?,tie,low,Disagrees — different quality criteria
+7,"What are the key differences between fine-tuning and the transformer architecture in deep learning, ",tie,high,Agrees with judge
+8,How did transparency tools contribute to understanding AI systems during the early COVID-19 pandemic,tie,high,Agrees with judge
+9,How does the Oxford English Dictionary define prompt engineering?,tie,high,Agrees with judge
+10,What is the main idea of Attention Is All You Need paper?,B,high,Agrees with judge
